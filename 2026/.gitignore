@@ -1,0 +1,10 @@
+.direnv/
+.nimble/
+.nimcache/
+.build/
+result
+result-*
+
+# Keep personal puzzle inputs local; example files can be committed.
+/day*/input
+/day*/input*.txt
