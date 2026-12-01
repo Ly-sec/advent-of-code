@@ -6,25 +6,22 @@
 
 ### Part 1
 
-TODO: Describe the main idea and how the solution works.
+Count how often each ID appears using a `CountTable`. Find the most common
+ID, multiply it into the answer, and remove it from the table. Repeat three
+times to select three different IDs without sorting the whole table.
 
 ### Part 2
 
-TODO: Describe what changes and whether anything from Part 1 can be reused.
+Use the same counts, but select the least common ID each time. Both parts
+work on a copy of the table so their selections stay independent.
 
 ## Complexity
 
-TODO: Define the input size used in the analysis.
+Let `n` be the number of input IDs and `k` the number of distinct IDs.
+Since `k` cannot exceed `n`, both parts together use:
 
-### Part 1
-
-- Time: TBD
-- Space: TBD
-
-### Part 2
-
-- Time: TBD
-- Space: TBD
+- Time: O(n) expected. Count the IDs once, then scan the table six times.
+- Space: O(k). Store the counts and a working copy, reading one line at a time.
 
 ## Running
 
@@ -34,3 +31,5 @@ From `2026/`, with the development shell active and your input in
 ```sh
 nim r day01/main.nim < day01/input.txt
 ```
+
+The program prints both answers, labelled `Part 1` and `Part 2`.
